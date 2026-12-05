@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dw-animated-film-still",
+  "title_zh": "动画定格",
+  "title_en": "Animated Film Still",
+  "series": "AI绘画每日一词",
+  "category": [
+    "style-translation",
+    "photo-transformation",
+    "cinematic"
+  ],
+  "status": "tested",
+  "source": {
+    "type": "recovered-history",
+    "original_date": null,
+    "evidence_date": "2026-11-29",
+    "evidence_date_precision": "exact"
+  },
+  "evidence": {
+    "confidence": "medium",
+    "article": "partial",
+    "prompt": "confirmed",
+    "assets": "candidates-found"
+  },
+  "published": {
+    "social": null,
+    "github": false
+  },
+  "summary": "同场景原创二维动画重绘；主体薄有色轮廓与硬边阴影，背景柔和干刷，共享光向。",
+  "tested_with": [],
+  "core_prompt": "把我上传的一张生活照片，做成一张独立 3:4 竖版《动画定格》对照海报。照片是唯一的内容参考，锁定主体身份、原动作、镜头角度、构图、光向和遮挡关系，保留最容易认出来的两处细节。未上传时，根据【场景】制作一帧自然手机随拍，并用这同一帧做对照，两者使用同一裁切，禁止各自另起构图。\n主画铺满画幅，把原场景画成原创二维手绘动画的一帧：主体按「薄轮廓、实涂色、硬边阴影」处理，用细窄的有色轮廓沿关键转折收形，每处主要形体用一块固有色和一块明确的阴影表现体积，少量高光只落在受光面。背景另外绘制，允许柔和的干刷和块面明暗，线比主体轻，远处降对比但保留原空间的纵深和物体位置；主体与背景共享同一光向和色温。根据【配色】收束用色，留空就从原照提取主色与阴影色。不要换脸、夸张五官、凭空加道具，不套知名动画角色或场景，不做三维渲染、全图同粗描边、照片上浮一层滤镜、胶片孔或厚纸边。\n原照缩成画宽约四分之一的小窗，在【小窗位置】等比展示，不压主体，不加厚边和装饰；如有上传，要直接放入原文件，不重绘，无法直接嵌入则只留一个干净空位供后放。文字按【文字模式】处理。有字只排【中文标题】与【英文标题】，在主画低细节留白中落版，不遮主角、动作或小窗；中文用窄身手写片名字，笔画清爽，英文用窄衬线体，字号约中文三分之一，与中文同轴，颜色从环境取对比色。无字则不排任何字。禁止附加标语、logo、水印、数字和拟造招牌字。只输出一张精确 3:4 竖图。",
+  "controls": [
+    "锁主体身份、动作、机位、光向与遮挡关系",
+    "主体以实涂色与一块明确阴影立形",
+    "背景另绘，柔和干刷与远处低对比",
+    "小窗原照等比呈现",
+    "不套知名动画角色或场景"
+  ],
+  "template": {
+    "id": "animated-film-still-base",
+    "status": "proposed"
+  },
+  "skill": {
+    "id": "animated-film-still",
+    "candidate": null
+  },
+  "assets_status": "identified-pending-binary-upload-and-rights-review",
+  "rights_status": "pending-review",
+  "assets": {
+    "preview": null,
+    "reported_example_count": 6,
+    "note": "Historical reference describes generated examples. Originals not in this GitHub backup. No placeholder. Rights to be checked per asset before release."
+  },
+  "notes": "四张模拟案例由母词换变量直出或重投，另两张标题为局部编辑；资料库另有四张扩展示例，未确认为最终组。；保留参考册所载母词，并非未经验证的逐图工具调用。"
+}

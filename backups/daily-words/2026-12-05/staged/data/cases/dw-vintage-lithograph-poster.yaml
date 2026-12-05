@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dw-vintage-lithograph-poster",
+  "title_zh": "石印旧景",
+  "title_en": "Vintage Lithograph Postcard",
+  "series": "AI绘画每日一词",
+  "category": [
+    "style-translation",
+    "editorial-poster",
+    "twin-poster"
+  ],
+  "status": "tested",
+  "source": {
+    "type": "recovered-history",
+    "original_date": null,
+    "evidence_date": "2026-11-28",
+    "evidence_date_precision": "exact"
+  },
+  "evidence": {
+    "confidence": "medium",
+    "article": "partial",
+    "prompt": "confirmed",
+    "assets": "candidates-found"
+  },
+  "published": {
+    "social": null,
+    "github": false
+  },
+  "summary": "上照下旧明信片；彩色石印套色、旧纸卡、画内印字与错位淡墨邮戳。",
+  "tested_with": [],
+  "core_prompt": "把上传的生活照做成一张 **3:4 竖版双生图**。上方约 43% 放原照，只等比缩放，保留原有构图、人物、动作和光线。下方把同一瞬间做成一张横向旧明信片，保留原照的机位、主体位置和遮挡关系。卡片正面朝上，四边完整可见，用象牙白纤维纸、轻微磨损的纸边和浅落影表现纸卡质感。卡面采用彩色石印风：保留照片的明暗和细节，把原照的主要颜色收成 3–5 组柔和的印色，避免整张泛黄。\n\n**把【1–2 个简体字】做成画内主标题。** 从天空、墙面、水面、桌面等低细节区域找留白，字完整印在彩色画面里。按场景定制笔形、大小和墨色，缩到手机预览也要读得清；字不要遮挡脸、动作和关键物件。笔画带一点印墨颗粒，和图像像同一次印上去。四周纸边留白，不加色底、标签、英文副题或其他说明。\n\n右上角盖一枚淡墨双圈邮戳，带三道细波纹，可轻压图边，和标题错开。圈内用一个呼应画面的图记，如雨滴、浪线或落日。不加假日期、地址线或水印。",
+  "controls": [
+    "同机位同动作同主体，原照片仅等比缩放",
+    "下方卡片四边完整，轻微磨损和浅落影",
+    "三至五组柔和印色，保留摄影明暗",
+    "一至二字印在画内低细节区",
+    "淡墨邮戳避开标题，不编日期或地址"
+  ],
+  "template": {
+    "id": "vintage-lithograph-poster-base",
+    "status": "proposed"
+  },
+  "skill": {
+    "id": "vintage-lithograph-poster",
+    "candidate": null
+  },
+  "assets_status": "identified-pending-binary-upload-and-rights-review",
+  "rights_status": "pending-review",
+  "assets": {
+    "preview": null,
+    "reported_example_count": 6,
+    "note": "Historical reference describes generated examples. Originals not in this GitHub backup. No placeholder. Rights to be checked per asset before release."
+  },
+  "notes": "收录的是修改后的教学提示词。画内题字、邮戳来自对已有海报的编辑，逐张编辑词未恢复；不能当真实上传照端到端实测。；保留参考册所载母词，并非未经验证的逐图工具调用。"
+}

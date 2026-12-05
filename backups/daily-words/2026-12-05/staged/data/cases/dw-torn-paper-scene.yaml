@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dw-torn-paper-scene",
+  "title_zh": "撕纸拾景",
+  "title_en": "Torn Paper Scene",
+  "series": "AI绘画每日一词",
+  "category": [
+    "material-transformation",
+    "photo-transformation",
+    "twin-poster"
+  ],
+  "status": "tested",
+  "source": {
+    "type": "recovered-history",
+    "original_date": null,
+    "evidence_date": "2026-11-27",
+    "evidence_date_precision": "exact"
+  },
+  "evidence": {
+    "confidence": "medium",
+    "article": "partial",
+    "prompt": "confirmed",
+    "assets": "candidates-found"
+  },
+  "published": {
+    "social": null,
+    "github": false
+  },
+  "summary": "用独立哑光薄纤维纸片重构照片；剪边与撕边分工，薄搭边与真实接触阴影。",
+  "tested_with": [],
+  "core_prompt": "根据我上传的一张生活照，制作一张独立3:4竖版「撕纸拾景」对照图。以照片为唯一内容参考，锁定主体、动作、朝向、机位、取景、光向和物件的前后关系；保留最容易认出的两个细节。只有未上传照片时，才根据【场景】生成一张自然的手机随拍作为对照，并以那一帧重构，不用别的构图。\n\n用预先手涂上色的哑光薄纤维纸重构整个画面。大纸片搭出明暗和空间，小纸片只留给辨识细节。每块纸有独立边界，局部露出不规则纤维、薄薄的搭边和极轻的接触阴影，纸内有浅淡不均匀的染色。切口与撕边混用：眼睛、手势、门窗或细物用清楚剪边，毛发、云、水和柔影可用撕边。近看能分辨纸片，缩小还能看出原照姿态与光向。按【配色】组织大色块；留空则从原照取色。保持平面纸拼贴，不保留照片像素作底，不加统一纹理、不画厚纸雕、立体摆件、杂志碎字、胶带或额外道具。\n\n原照按【对照版式】等比呈现。默认主画铺开，角落放不遮挡主体的小幅原照；也可用上下对照，两区使用同一取景。实拍原文件须原样嵌入，不重绘、不调色；无法原样嵌入则留下空位供后放。没有上传图时，可以呈现AI模拟随拍，与纸画中的主体位置及姿态对应。\n\n【文字模式】默认无字；选双语时，只在【文字位置】的完整留白上排中文「【中文标题】」和英文「【英文标题】」。中文用粗细对比明确、略带手工切角的宋体，英文用窄体大写无衬线、字距稍宽，字号约为中文三分之一。对齐成一个字组，字色取图内深色，不盖主体和原照。不加序号、伪字、标志或水印。",
+  "controls": [
+    "主体、动作、机位、光向与两个识别细节不动",
+    "大纸片建立形体，小纸片用于辨识细节",
+    "剪边用于眼睛门窗等硬细节，撕边用于毛发云水",
+    "每片边界、纤维、轻薄阴影可见",
+    "不使用原照片像素作材质底"
+  ],
+  "template": {
+    "id": "torn-paper-scene-base",
+    "status": "proposed"
+  },
+  "skill": {
+    "id": "torn-paper-scene",
+    "candidate": null
+  },
+  "assets_status": "identified-pending-binary-upload-and-rights-review",
+  "rights_status": "pending-review",
+  "assets": {
+    "preview": null,
+    "reported_example_count": 6,
+    "note": "Historical reference describes generated examples. Originals not in this GitHub backup. No placeholder. Rights to be checked per asset before release."
+  },
+  "notes": "六张模拟随拍用母词换变量；第二张后来局部改题字，不属于母词直接输出。；保留参考册所载母词，并非未经验证的逐图工具调用。"
+}

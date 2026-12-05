@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dw-reverse-glass-painting",
+  "title_zh": "玻璃背画",
+  "title_en": "Reverse Glass Painting",
+  "series": "AI绘画每日一词",
+  "category": [
+    "material-transformation",
+    "twin-poster",
+    "optical-refraction"
+  ],
+  "status": "tested",
+  "source": {
+    "type": "recovered-history",
+    "original_date": null,
+    "evidence_date": "2026-12-02",
+    "evidence_date_precision": "exact"
+  },
+  "evidence": {
+    "confidence": "medium",
+    "article": "partial",
+    "prompt": "confirmed",
+    "assets": "candidates-found"
+  },
+  "published": {
+    "social": null,
+    "github": false
+  },
+  "summary": "初版薄玻璃背面平涂；晶玻版仅编辑现有海报下半，厚透明倒角、窗形反射与真实折射焦散。",
+  "tested_with": [],
+  "core_prompt": "### A. 初版母词（薄玻璃效果）\n\n生成一张独立的 3:4 竖版「玻璃背画」对照海报。若有上传照片，以该照片为唯一画面来源；若没有，先按【照片】模拟一张自然手机随拍。上半幅放未经转绘的照片，下半幅用同样的取景、机位、动作、主体位置及前后关系重画。保留人物五官、服装或对象最容易辨认的细节，不更换场景或左右翻转。成图只比较这一张照片和它的转绘。\n下半画面像从正面观看一块背面手绘的平玻璃。轮廓、眼神或物体亮边是细密而略不齐整的手绘颜料线；边线后叠实色小块和细笔扫开的半透明颜料，保留少数透明底与扁平笔触，不做凸起漆线。主色取自照片；若给出【配色】则用其统领，保留真实照片的主色关系。透过玻璃能清楚看到笔触，在边角留一小条浅反光和很窄的玻璃边，反光不能遮主体，不做裂纹、镶铅玻璃、窗格、镜面倒影、霓虹或写实照片加玻璃滤镜。背景物可以简化，但不凭空添加。下半保留一处连续的安静色块供排版。【文字】为无字时，画面不放任何文字；若给出中英标题，仅在下半留白写这两个标题：中文主标题用细横粗竖、带上挑收笔的手绘招牌字，英文用约中文三分之一字高的窄体小型大写，贴同一条边或基线，以象牙白或画面深色落字，不压主体，不加其他文字、水印或伪字。\n\n### B. 晶玻版实际编辑指令（原英文）\n\n适用输入：已有成品上下双生图。英文保留实际编辑用语，不是面向 X 的发帖文案。\n\nEdit the provided finished upper/lower comparison poster. Keep the whole upper photograph exactly as in the source: no changes to cropping, colors, objects or fine detail; retain vertical 3:4 canvas and the original split. Redesign only the bottom panel. Strong visible contrast: a photographed thick optically clear precision-cut lead-free crystal glass slab, lying tilted a few degrees on a dark matte neutral staging surface, framed close, one long side and its cross-section plainly visible. Keep the scene of the lower artwork recognizably the same as the source image; retain positions, direction, posture, and existing visual story. Paint the scene as flat hand-painted reverse glass from the back, using luminous translucent enamel washes, hard-edged transparent color, selectively opaque foreground marks. Remove all oily impasto, heavy dry bristles and opaque painted backdrop. Leave clear irregular sections in the image's nonessential background and a wide unpainted perimeter so one can see through the actual material. Key: prominent broad faceted bevel, silvery glass specular accents with paired offset reflections in clear regions at different depths, realistic lightbending and double-image offsets only at bevels, a small selective rainbow dispersion at one corner and a wide sharp-edged blue/amber light caustic visibly cast beyond the slab onto the backdrop. Put bevel and caustic asymmetrically where strongest. Place two restrained studio window reflection bands, prioritize glass lens-like clarity; protect subjects and words by keeping glare in blank areas. Hero polished not plastic, no diamond chips, no shards, no collage, no extra text. Entire bottom view still very large, physical slab occupies most of the lower half.",
+  "controls": [
+    "保持原上半完全不变，保留同一画面叙事",
+    "背面颜料扁平透亮，不做厚涂或漆线",
+    "晶玻板边缘厚透明斜切面可见",
+    "少量双反射、色散、板外蓝琥珀焦散",
+    "反光避开主体与准确文字"
+  ],
+  "template": {
+    "id": "reverse-glass-painting-base",
+    "status": "proposed"
+  },
+  "skill": {
+    "id": "reverse-glass-painting",
+    "candidate": null
+  },
+  "assets_status": "identified-pending-binary-upload-and-rights-review",
+  "rights_status": "pending-review",
+  "assets": {
+    "preview": null,
+    "reported_example_count": 6,
+    "note": "Historical reference describes generated examples. Originals not in this GitHub backup. No placeholder. Rights to be checked per asset before release."
+  },
+  "notes": "初版模拟示例与晶玻六张局部编辑分开；晶玻英文编辑词有原文，尚未验证单条上传照母词。；保留参考册所载母词，并非未经验证的逐图工具调用。"
+}
