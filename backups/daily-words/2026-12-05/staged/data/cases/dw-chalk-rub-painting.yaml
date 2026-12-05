@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dw-chalk-rub-painting",
+  "title_zh": "粉笔擦色",
+  "title_en": "Chalk Rub Painting",
+  "series": "AI绘画每日一词",
+  "category": [
+    "material-transformation",
+    "style-translation",
+    "twin-poster"
+  ],
+  "status": "tested",
+  "source": {
+    "type": "recovered-history",
+    "original_date": null,
+    "evidence_date": "2026-11-30",
+    "evidence_date_precision": "exact"
+  },
+  "evidence": {
+    "confidence": "medium",
+    "article": "partial",
+    "prompt": "confirmed",
+    "assets": "candidates-found"
+  },
+  "published": {
+    "social": null,
+    "github": false
+  },
+  "summary": "乌黑卡纸直接承担暗部，粉笔横侧擦出宽色块、漏黑、方向性颗粒与断续白粉线。",
+  "tested_with": [],
+  "core_prompt": "输出一张独立 3:4 竖版上下双生海报，上下各占 50%，直接相接。内容：【场景】。有上传照片时，上半使用该照片，不改主体、动作、透视、光线和相对位置，必要时仅适配裁切；没有照片时，上半按场景做一张自然的手机随拍。下半用完全相同的主体、动作、机位与关键物件关系，重新画成一张真正画在乌黑哑光卡纸上的彩色粉笔画。不能把上半照片压暗或叠颗粒。下半的转换要明显：先把大轮廓归纳成几块易认的形；用【粉笔配色】把粉笔横过来，在少数主体和环境块面横擦出宽大、疏松、不均匀的粉色轨迹，能看见擦痕的走向、粗粝颗粒、纸面漏黑和粉末在色块边缘留下的碎屑；以一两段短而断续的白粉笔线锁住关键细节。暗部直接留出整块乌黑纸面，让画面像彩色黑板报插画。保留照片的重要识别点，至少两块显眼色面可以跳出照片原色，克制地使用三四种粉笔；不要写实细描、铅笔细排线、蜡笔油亮感、数字平滑渐变、大面积灰白粉雾或发光效果。文字：【标题】。有标题时只在下半已有留白内以同款粉笔手绘标题，中文笔画宽而有擦痕，英文用较细的窄体粉笔字，字高约中文三分之一；沿场景已有的结构线排，避开主体，不要另垫标题框。填“无”时全图无字。不要添加额外图案、物件、标识、边框或水印。",
+  "controls": [
+    "上下等高同一主体与动作",
+    "黑纸暗部直接留空，不涂成灰雾",
+    "三四种彩色粉笔宽侧擦，两块色面可跳出原色",
+    "短白线仅锁识别细节",
+    "标题也采用粉笔擦痕，避开主体"
+  ],
+  "template": {
+    "id": "chalk-rub-painting-base",
+    "status": "proposed"
+  },
+  "skill": {
+    "id": "chalk-rub-painting",
+    "candidate": null
+  },
+  "assets_status": "identified-pending-binary-upload-and-rights-review",
+  "rights_status": "pending-review",
+  "assets": {
+    "preview": null,
+    "reported_example_count": 6,
+    "note": "Historical reference describes generated examples. Originals not in this GitHub backup. No placeholder. Rights to be checked per asset before release."
+  },
+  "notes": "取代反差偏弱的《黑纸拾光》；六张模拟随拍，仅更换变量。真实上传照未实测。；保留参考册所载母词，并非未经验证的逐图工具调用。"
+}
